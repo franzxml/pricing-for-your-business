@@ -1,14 +1,14 @@
 # Pricing for Your Business
 
-Aplikasi open source untuk membantu usaha kuliner mengelola harga, biaya, dan performa menu. Satu instalasi ditujukan untuk satu usaha.
+An open-source application that helps food businesses manage costs, prices, and menu performance. Each installation is intended for a single business.
 
 ## Status
 
-Prototipe Laravel Rust mencakup pengelolaan menu dan bahan, HPP, harga pasar, penjualan, SAW, rekomendasi, bundling, promosi, dashboard, dan impor/ekspor. Kesesuaian seluruh aturan dan pengujian menyeluruh masih berlangsung; aplikasi belum siap untuk operasional. Lihat [rencana tugas](docs/Task.md) dan [hasil pemeriksaan](docs/Report.md).
+The Laravel Rust prototype includes menu and ingredient management, cost of goods sold, market prices, sales, SAW-based price recommendations, bundles, promotions, a dashboard, and data import and export. Verification of all business rules and comprehensive testing are still in progress; the application is not yet ready for production use. See the [task plan](docs/Task.md) and [test report](docs/Report.md).
 
-## Pengembangan
+## Development
 
-Laravel Rust masih beta dan memerlukan Rust 1.99 atau lebih baru. [Petunjuk resmi](https://laravel.com/rust/docs/installation). Konfigurasi contoh menggunakan SQLite; MySQL 8 adalah target produksi. Untuk instalasi lokal baru:
+Laravel Rust is still in beta and requires Rust 1.99 or later. See the [official installation guide](https://laravel.com/rust/docs/installation). The example configuration uses SQLite; MySQL 8 is the production target. To set up a new local installation:
 
 ```sh
 cp .env.example .env
@@ -19,12 +19,12 @@ cargo run --locked -- admin:create
 cargo run --locked
 ```
 
-Masukkan nama pengguna dan kata sandi admin secara interaktif; tidak ada kredensial bawaan. Buka `http://localhost:8000`. Perintah kunci dan migrasi diperiksa pada direktori SQLite baru; alur browser diperiksa dengan data sintetis. Sebelum produksi, tetapkan konfigurasi aman dan tinjau [keamanan](docs/Security.md). Jalankan `cargo test --locked -- --test-threads=1` untuk tes lokal. Untuk MySQL, lihat [pengujian](docs/Quality.md); jangan gunakan database yang berisi data.
+Enter an administrator username and password interactively; there are no default credentials. Open `http://localhost:8000`. Key generation and migrations were checked against a new SQLite database; browser flows were checked with synthetic data. Before deploying, configure the application securely and review the [security documentation](docs/Security.md). Run `cargo test --locked -- --test-threads=1` for local tests. For MySQL testing, see [testing](docs/Quality.md); do not use a database containing data you need to keep.
 
-## Dokumentasi
+## Documentation
 
-[Panduan kontribusi](AGENTS.md) · [Kebutuhan](docs/PRD.md) · [Arsitektur](docs/Architecture.md) · [Pengujian](docs/Quality.md)
+[Contributor guide](AGENTS.md) · [Requirements](docs/PRD.md) · [Architecture](docs/Architecture.md) · [Testing](docs/Quality.md)
 
-## Lisensi dan atribusi
+## License and attribution
 
-Dikembangkan oleh [franzxml](https://github.com/franzxml). Kode tersedia dengan [lisensi MIT](LICENSE).
+Developed by [franzxml](https://github.com/franzxml). The code is available under the [MIT License](LICENSE).

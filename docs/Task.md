@@ -49,3 +49,7 @@ Acuan: [REQ-001–REQ-007](PRD.md#cakupan-versi-pertama). Bangun seluruh fitur s
 7. Dashboard, ekspor dan uji menyeluruh.
 
 Kriteria: setiap alur menyediakan validasi dan tes kasus gagal; uji SQLite, serta migrasi dan alur penting MySQL 8. Laporkan hasil aktual dalam [Report](Report.md). Status: belum selesai.
+
+## TASK-003 — Deskripsi repositori dan bahasa README
+
+Tambahkan deskripsi repositori GitHub dalam bahasa Inggris dan terjemahkan README ke bahasa Inggris. Pertahankan status prototipe, perintah setup, lisensi dan atribusi. Periksa tautan serta deskripsi yang tersimpan, catat hasil di [Report](Report.md), dan kirim perubahan ke `main`.

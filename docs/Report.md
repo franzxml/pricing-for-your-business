@@ -75,3 +75,9 @@ Sumber spesifikasi dan ID tugas: [Task.md](Task.md).
 - AGENTS.md Maintenance Check: status, setup dan bukti stack diperbarui sesuai implementasi; dokumen terkait diselaraskan. Git Compliance Check: peninjauan file, identitas, remote dan target dilakukan sebelum commit/push yang diminta pengguna.
 
 - `cargo clippy --locked --all-targets -- -D warnings` belum berjalan karena komponen Clippy tidak terpasang. Build frontend dan pemeriksaan otomatis aksesibilitas belum dijalankan.
+
+### 2026-12-16 | TASK-003 — Deskripsi repositori dan README
+
+- README diterjemahkan ke bahasa Inggris dengan mempertahankan status prototipe, petunjuk setup, lisensi MIT, dan atribusi pengembang. Deskripsi GitHub diatur dalam bahasa Inggris.
+- Verifikasi: tinjau perubahan Markdown, tautan lokal, deskripsi repositori dan status Git. Perubahan tidak mengubah kode aplikasi; tes aplikasi tidak diperlukan.
+- AGENTS.md Maintenance Check: tidak ada perubahan stack atau alur yang memerlukan pembaruan panduan. Git Compliance Check: commit dan push ke `main` diminta pengguna; tinjau identitas dan remote sebelum mengirim.
