@@ -1,0 +1,11 @@
+use laravel::model::model;
+use laravel::time::Timestamp;
+
+#[model]
+pub struct Category {
+    pub id: u64,
+    pub name: String,
+    pub normalized_hash: String,
+    pub created_at: Timestamp,
+    pub updated_at: Timestamp,
+}
